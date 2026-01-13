@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+<link rel="icon" href="slcricket.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="slcricket.png">
+<meta name="theme-color" content="#0b3d2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scoreboard">
+    <h2>Score Board</h2>
+
+    <div class="score">
+        <span id="runs">0</span>/<span id="wickets">0</span>
+    </div>
+
+    <div class="overs">
+        Overs: <span id="overs">0.0</span>
+    </div>
+
+    <div class="buttons">
+    <button onclick="addBall(0)">0</button>
+    <button onclick="addBall(1)">1</button>
+    <button onclick="addBall(2)">2</button>
+    <button onclick="addBall(3)">3</button>
+    <button onclick="addBall(4)">4</button>
+    <button onclick="addBall(6)">6</button>
+    
+
+    <button onclick="addExtra('WD')">WD</button>
+    <button onclick="addExtra('NB')">NB</button>
+    <button class="undo" onclick="undoLast()">Undo</button>
+    <button class="wicket" onclick="addBall('W')">W</button>
+
+</div>
+<div class="runout-box">
+    <input type="number" id="runoutRuns" placeholder="Runs" min="0" max="6">
+    <button onclick="runOutFromInput()">Run Out</button>
+</div>
+
+    <h3>Over History</h3>
+    <div id="history" class="history"></div>
+
+    <button class="reset" onclick="resetMatch()">Reset</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
